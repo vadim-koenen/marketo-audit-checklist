@@ -32,7 +32,7 @@ Longer notes on the framework, including how I structure the engagements:
 [vadimkoenen.com/marketo-consultant](https://vadimkoenen.com/marketo-consultant/)
 
 Related field notes on the operating-vs-tooling distinction in RevOps:
-[vadim-koenen.github.io/revops](https://vadim-koenen.github.io/revops/)
+[vadimkoenen.com/marketo-audit-services](https://vadimkoenen.com/marketo-audit-services/)
 
 ## License
 
@@ -44,6 +44,6 @@ Maintained by **Vadim Koenen** — marketing automation, RevOps, and GTM systems
 
 - Website: https://vadimkoenen.com
 - LinkedIn: https://www.linkedin.com/in/vadim-koenen-mba/
-- Field notes & case studies: https://vadim-koenen.github.io/
+- Field notes & case studies: https://vadimkoenen.com/resources/
 
 Pull requests welcome. Especially edits that come from your own audit experience — the catalog of `04-quiet-bugs` is intentionally extensible.
