@@ -36,14 +36,14 @@ Copy this file, rename it `<campaign-name>-qa.md`, and fill in each section.
 - **Any Wait step over 30 days:** (yes/no, and which step)
 - **Any step that updates a field used in another smart list** (cross-campaign dependency)**:**
 - **Any step that sends communications:** yes / no
-  - If yes — does the smart list exclude the global unsubscribe segment?
+  - If yes — is the email marked operational? Operational emails ignore unsubscribes, so use them only for receipts, confirmations and auto-responders.
   - If yes — is there an explicit suppression block for any audience that should not receive this?
 
 ## Salesforce interaction
 
 - **Does this campaign sync to a SFDC campaign?** yes / no
   - If yes — name of the SFDC campaign:
-  - If yes — program-status-to-campaign-status mapping defined? yes / no
+  - If yes — do the program statuses match the campaign statuses exactly? They do not sync otherwise. yes / no
 - **Does this campaign create or modify SFDC tasks?** yes / no
 - **Does this campaign create or modify SFDC records** (lead, contact, opportunity)**?** yes / no
 

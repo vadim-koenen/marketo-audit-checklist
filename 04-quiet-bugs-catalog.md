@@ -68,13 +68,13 @@ Treat this catalog as a parallel pass while running [`02-instance-health-checks.
 
 ---
 
-## 7. Webinar program syncing to SFDC campaign without status mapping
+## 7. Webinar program that never synced to its SFDC campaign
 
-**What it looks like:** A webinar program in Marketo syncs to a Salesforce campaign. The campaign exists. Members sync. But the Marketo program status (Registered / Attended / No-show) does not map to a Salesforce campaign status. Sales sees the member, cannot tell from Salesforce whether they actually attended.
+**What it looks like:** A webinar program in Marketo is supposed to sync to a Salesforce campaign. The campaign exists, but the two use different statuses, and a program and a campaign [do not sync unless the statuses match exactly](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/crm-sync/salesforce-sync/sfdc-sync-details/how-to-match-program-statuses-and-salesforce-campaign-statuses-prior-to-sync). If someone saw that error and moved on, the sync was never set up. Sales cannot tell from Salesforce who registered and who attended.
 
 **Why it matters:** Post-webinar follow-up motions degrade because sales cannot differentiate "registered" from "attended" without going into Marketo. Most won't.
 
-**How to detect:** Pull the list of Marketo programs synced to SFDC campaigns. For each, verify program-status-to-SFDC-campaign-status mapping is defined and current.
+**How to detect:** List the webinar programs from the last quarter. For each one, check that it is synced to a Salesforce campaign. Then open that campaign and look for the people who attended.
 
 ---
 
