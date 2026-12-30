@@ -14,7 +14,7 @@ For each section, work item-by-item, document findings, and decide whether to fi
 - [ ] List all smart campaigns where the smart list references a field that has not been populated in the last 90 days. Each is a silently shrinking segment.
 - [ ] List all triggered campaigns that fire on both Lead and Contact records for the same person. Each is a likely double-count.
 - [ ] List all smart campaigns with a Wait step over 30 days. Verify each is intentional, not a leftover from a one-time campaign.
-- [ ] List all smart campaigns that send email. Verify each has a current unsubscribe segment in the suppression block.
+- [ ] List all smart campaigns that send an [operational email](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational). Verify each one is a receipt, a confirmation or an auto-responder. Operational emails ignore unsubscribes.
 
 ## Section 2: Programs
 
@@ -42,15 +42,14 @@ For each section, work item-by-item, document findings, and decide whether to fi
 ## Section 5: Suppression and unsubscribes
 
 - [ ] List all suppression segments. Verify each is mutually consistent with scoring — you should not be suppressing a person while simultaneously scoring them up.
-- [ ] Verify global unsubscribe is enforced before send on every email program.
-- [ ] List any programs whose smart list intentionally excludes the global unsubscribe segment. Each is a deliverability risk.
+- [ ] List any marketing email that is marked operational. Marketo [stops marketing emails to unsubscribed people](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/email-marketing/deliverability/understanding-unsubscribe) without an extra filter, but an operational email still goes to them.
 - [ ] Verify suppression for "unengaged" leads has a consistent definition across teams (and is not contradicted by an active nurture program).
 
 ## Section 6: Integration with Salesforce
 
-- [ ] List Salesforce sync errors over the last 30 days. Group by error type. Address the top three.
+- [ ] Export the [Salesforce sync errors](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/crm-sync/salesforce-sync/salesforce-sync-errors) once a week for a month, because Marketo only shows the last five days. Group by error type. Address the top three.
 - [ ] Verify lifecycle status changes flow Marketo → Salesforce cleanly and do not fight Salesforce-side automation (validation rules, workflows, flows).
-- [ ] List Salesforce campaigns Marketo programs are synced to. Verify each has a program-status-to-campaign-status mapping defined.
+- [ ] List the Marketo programs that should sync to a Salesforce campaign. Verify each one actually does. They [do not sync unless the statuses match exactly](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/crm-sync/salesforce-sync/sfdc-sync-details/how-to-match-program-statuses-and-salesforce-campaign-statuses-prior-to-sync).
 - [ ] Verify lead-to-contact conversion preserves the necessary Marketo behavior history (interesting moments, score, program history).
 - [ ] Verify Marketo's sync user has the correct field-level security on every field Marketo reads or writes.
 

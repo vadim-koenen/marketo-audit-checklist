@@ -2,7 +2,7 @@
 
 A practical, field-tested checklist for auditing Marketo instances. Built for marketing operations leads, RevOps practitioners, and consultants who need to scope a Marketo cleanup that holds up after the engagement ends.
 
-This is not a vendor checklist. It is not a two-hundred-item best-practices list nobody reads. It is the set of questions and checks I run when scoping a Marketo audit, organized so a small team can work through it in two weeks without losing the thread.
+This is not a vendor checklist. It is not a two-hundred-item best-practices list nobody reads. It is the set of questions and checks I run when scoping a Marketo audit, organized so a small team can work through it in four weeks without losing the thread.
 
 ## What's in here
 
